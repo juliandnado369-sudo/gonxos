@@ -1,0 +1,9 @@
+GONXOS · GRUPO 500
+
+1) La página está en index.html. Está conectada al proyecto Supabase indicado y utiliza la publishable key (clave pública).
+2) El panel de administrador usa Supabase Auth. Inicia sesión con el correo y contraseña del usuario creado en Authentication > Users.
+3) Los participantes se leen públicamente. Solo el UID configurado en la política RLS puede actualizar sus gonxos.
+4) Para publicar gratis, sube index.html a un repositorio de GitHub y activa Settings > Pages > Deploy from a branch > main > /(root).
+5) No compartas contraseñas ni claves secret/service_role. La publishable key es pública y está pensada para el navegador.
+
+NOTA: la página permite sumar +1. No incluye todavía historial de movimientos, restar puntos ni edición de nombres.
